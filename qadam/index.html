@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <meta name="description" content="Qadam — платформа взаимопомощи соседей для направления Community Engagement.">
+  <title>Qadam — первая помощь рядом</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="wrap">
+    <nav class="nav">
+      <a class="brand" href="#top"><span class="brand-mark">↗</span>qadam</a>
+      <div class="nav-links">
+        <a href="#initiatives">Запросы</a>
+        <a href="#how">Сценарий</a>
+        <a href="#inbox">Отклики</a>
+        <a href="#impact">Эффект</a>
+      </div>
+      <button class="btn btn-dark" data-open-modal="need">Попросить помощь</button>
+    </nav>
+  </div>
+
+  <main id="top">
+    <section class="wrap hero">
+      <div>
+        <span class="eyebrow"><i></i> Social & Human Capital / Community Engagement</span>
+        <h1>Помочь соседу проще, когда понятно <em>кому</em> и <em>как</em>.</h1>
+        <p>Qadam собирает короткие просьбы о разовой помощи пожилым соседям в одной ленте: принести продукты, сопроводить до аптеки, помочь с телефоном или просто выйти на прогулку.</p>
+        <div class="actions">
+          <a class="btn btn-dark" href="#initiatives">Найти просьбу</a>
+          <button class="btn btn-outline" data-open-modal="need">Добавить просьбу</button>
+        </div>
+        <div class="hero-note">Фокус MVP: один пользователь - один острый момент, когда помощь нужна рядом и сегодня.</div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="map-dot dot-a"></div>
+        <div class="map-dot dot-b"></div>
+        <div class="map-dot dot-c"></div>
+        <div class="route"></div>
+        <div class="quote-card">
+          <strong>Аружан увидела просьбу соседки и закрыла ее за 40 минут.</strong>
+          <span>Было: чат дома и потерянные сообщения. Стало: короткая заявка, отклик, подтверждение.</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap stats">
+      <div class="stat"><b id="statNeeds">6</b><span>активных просьб в районе</span></div>
+      <div class="stat"><b id="statResponses">0</b><span>откликов в демо-сессии</span></div>
+      <div class="stat"><b>31,4%</b><span>волонтерской помощи в РК связано с пожилыми</span></div>
+    </div>
+
+    <section class="wrap research">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Почему именно эта боль</span>
+          <h2 style="margin-top:14px">Разовые просьбы теряются быстрее, чем появляются помощники.</h2>
+        </div>
+        <p>В зоне Community Engagement важно показать не общий каталог добрых дел, а конкретный переход от просьбы к первому действию.</p>
+      </div>
+      <div class="insight-grid">
+        <div class="insight"><b>1</b><span>Пожилому человеку неудобно писать в общий чат и повторять просьбу.</span></div>
+        <div class="insight"><b>2</b><span>Молодые волонтеры готовы помочь, но не видят маленьких задач рядом.</span></div>
+        <div class="insight"><b>3</b><span>Организатору нужно видеть не лайки, а конкретные заявки на участие.</span></div>
+      </div>
+    </section>
+
+    <section class="wrap" id="initiatives">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Единая точка входа</span>
+          <h2 style="margin-top:14px">Просьбы, на которые можно откликнуться сегодня.</h2>
+        </div>
+        <p>Фильтры больше не распыляют проект по разным трекам: все карточки остаются внутри одной проблемной зоны - локальная взаимопомощь.</p>
+      </div>
+      <div class="filters">
+        <button class="filter active" data-filter="Все">Все</button>
+        <button class="filter" data-filter="Продукты">Продукты</button>
+        <button class="filter" data-filter="Аптека">Аптека</button>
+        <button class="filter" data-filter="Цифровая помощь">Цифровая помощь</button>
+        <button class="filter" data-filter="Прогулка">Прогулка</button>
+      </div>
+      <div class="cards" id="cards"></div>
+    </section>
+
+    <section class="steps" id="how">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Двусторонний сценарий</span>
+            <h2 style="margin-top:14px">От просьбы - к подтвержденной помощи.</h2>
+          </div>
+          <p>В демо можно пройти весь ключевой путь: создать просьбу, откликнуться и увидеть заявку в панели организатора.</p>
+        </div>
+        <div class="step-grid">
+          <div class="step"><span class="step-num">01</span><h3>Сформулировать просьбу</h3><p>Одна задача, район, время и понятный результат.</p></div>
+          <div class="step"><span class="step-num">02</span><h3>Откликнуться</h3><p>Помощник оставляет имя и способ связи для организатора.</p></div>
+          <div class="step"><span class="step-num">03</span><h3>Подтвердить</h3><p>Организатор видит отклики и закрывает просьбу после выполнения.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap inbox" id="inbox">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Панель организатора</span>
+          <h2 style="margin-top:14px">Отклики не исчезают в чате.</h2>
+        </div>
+        <p>Это закрывает главный пробел MVP: теперь действие второй стороны видно внутри продукта, а не только в рассказе.</p>
+      </div>
+      <div class="inbox-grid">
+        <div class="inbox-panel">
+          <div class="panel-head">
+            <strong>Заявки на помощь</strong>
+            <span id="responseCount">0 новых</span>
+          </div>
+          <div id="responses" class="responses"></div>
+        </div>
+        <div class="data-panel">
+          <strong>Архитектура для общего доступа</strong>
+          <p>Данные хранятся в общей базе Supabase (Postgres): таблицы `needs` и `responses` доступны всем посетителям сайта через REST API, а не только в браузере одного человека.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap impact" id="impact">
+      <div>
+        <span class="eyebrow">Модель эффекта</span>
+        <h2 style="margin-top:16px">Эффект считается прозрачно.</h2>
+        <p style="color:var(--muted);line-height:1.55;max-width:430px">Формула для TVEP: закрытые просьбы × среднее число затронутых людей × коэффициент доверия повторного участия.</p>
+      </div>
+      <div class="impact-box">
+        <label>Сколько просьб команда закрывает за месяц?</label>
+        <input id="peopleRange" type="range" min="2" max="40" value="12">
+        <div class="range-row">
+          <span>2 просьбы</span>
+          <strong><span id="peopleCount">12</span> закрыто</strong>
+          <span>40 просьб</span>
+        </div>
+        <div class="impact-result">
+          <b id="impactNumber">54</b>
+          <span>человека получают прямой или семейный эффект за месяц</span>
+        </div>
+        <small>Расчет: просьбы × 3 человека × 1,5 коэффициент доверия.</small>
+      </div>
+    </section>
+
+    <section class="wrap">
+      <div class="cta">
+        <div>
+          <span class="eyebrow">Ваш ход</span>
+          <h2 style="margin-top:15px">Добавьте просьбу, на которую сосед сможет откликнуться.</h2>
+        </div>
+        <button class="btn btn-dark" data-open-modal="need">Попросить помощь</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>© 2026 Qadam. Tech Vision MVP</span>
+      <span>Community Engagement</span>
+    </div>
+  </footer>
+
+  <div class="modal" id="needModal" role="dialog" aria-modal="true" aria-labelledby="needTitle">
+    <div class="modal-card">
+      <button class="close" data-close-modal aria-label="Закрыть">×</button>
+      <span class="eyebrow">Новая просьба</span>
+      <h2 id="needTitle" style="margin-top:14px">Кому нужна помощь?</h2>
+      <form class="form" id="needForm">
+        <label>Коротко о задаче<input name="title" required maxlength="48" placeholder="Например, купить лекарства"></label>
+        <label>Тип помощи<select name="category"><option>Продукты</option><option>Аптека</option><option>Цифровая помощь</option><option>Прогулка</option></select></label>
+        <label>Район или ориентир<input name="place" required maxlength="42" placeholder="Например, 7 мкр, дом 12"></label>
+        <label>Когда нужно<input name="time" required maxlength="32" placeholder="Сегодня до 18:00"></label>
+        <button class="btn btn-dark" type="submit">Опубликовать просьбу</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinTitle">
+    <div class="modal-card">
+      <button class="close" data-close-modal aria-label="Закрыть">×</button>
+      <span class="eyebrow">Отклик</span>
+      <h2 id="joinTitle" style="margin-top:14px">Я могу помочь</h2>
+      <form class="form" id="joinForm">
+        <input type="hidden" name="needTitle" id="joinNeedTitle">
+        <label>Ваше имя<input name="name" required maxlength="32" placeholder="Например, Аружан"></label>
+        <label>Как связаться<input name="contact" required maxlength="48" placeholder="Телефон или Telegram"></label>
+        <label>Комментарий<input name="comment" maxlength="80" placeholder="Например, могу подойти после уроков"></label>
+        <button class="btn btn-dark" type="submit">Отправить отклик</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/supabase-client.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
